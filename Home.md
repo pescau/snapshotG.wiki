@@ -1,8 +1,9 @@
 snapshotG - snapshots de gonzalo
 =========
-just read the raw version of this file
+
 ES
 --
+### Historia
 (maybe english readme below, e também tal vez português lá baixo): estamos usando rsnapshot (http://www.rsnapshot.org/) para hacer backups incrementales, pero como tenemos mucha información, la etapa de borrado demora demasiado tiempo:
 ```
   [11/Nov/2014:01:45:02] echo 16401 > /var/run/rsnapshot.pid
@@ -32,6 +33,8 @@ Otra vez: estamos hablando de MUCHA información.
 Entonces, usando como base http://www.mikerubel.org/computers/rsync_snapshots/#Incremental y en particular la sugerencia de John Pelan (buscar "Update (2003.05.02): John Pelan"), se recicla el último directorio, de forma que borraría solo lo que no está mas. 
 
 Y aparentemente funciona. Prestar mucha atención a la advertencia en el siguiente párrafo
+### Funcionamiento
+
 
 EN
 --
